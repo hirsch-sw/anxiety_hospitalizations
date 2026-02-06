@@ -10,7 +10,8 @@ The data available in the `00_data` folder is from external references on ICD-9 
 In the `01_code` folder contains the following scripts:
 - `anx_hosp_cleaning.sql` which is a SQL script for basic database structuring
 - `anxiety_hospitalizations.ipynb` a Jupyter notebook featuring data cleaning, model generation and analysis
-- `RAG_anx_clean.py` a first attempt at a RAG with streamlit interface for looking up anxiety treatment guidelines.
+- `RAG_anx_clean.py` a first attempt at a RAG with streamlit interface for looking up anxiety treatment guidelines. This was an optional exploratory exercise.
 
->[!IMPORTANT]
->Paths may be incorrect
+### Writeups
+In `02_reports` you can find `RAG_writeup.pdf`, which is an explanation of the logic behind the RAG model selected and executed. 
+The model writeup is considered to be contained in `anxiety_hospitalizations.ipynb`.
