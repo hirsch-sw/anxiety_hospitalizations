@@ -12,5 +12,5 @@ In the `01_code` folder contains the following scripts:
 - `anxiety_hospitalizations.ipynb` a Jupyter notebook featuring data cleaning, model generation and analysis
 - `RAG_anx_clean.py` a first attempt at a RAG with streamlit interface for looking up anxiety treatment guidelines.
 
-[!IMPORTANT]
-Paths may be incorrect
+>[!IMPORTANT]
+>Paths may be incorrect
